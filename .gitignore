@@ -1,0 +1,17 @@
+# NetBeans / Ant
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+
+# Java
+*.class
+*.log
+
+# IDEs / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
